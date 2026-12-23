@@ -1,8 +1,10 @@
 
 **Weather Application**
 Problem Statement!
+
 Create a simple web-based Weather Application using Python. The application should allow users to search for the current weather of a city and display the required weather information.
-Assigned Feature Set
+
+**Assigned Feature Set**
 Feature Set A
 Search weather by city
 Display temperature
@@ -26,7 +28,8 @@ Requests (to call the API)
 python-dotenv (to load the API key from .env)
 OpenWeatherMap API (real-time weather data)
 HTML5 and CSS3
-AI Tools Used
+
+**AI Tools Used**
 Claude (by Anthropic) was used to help generate and explain parts of the code.
 Important AI Prompts / AI Usage
 Claude/AI assistance was used for generating and understanding parts of the code. The main prompt given to Claude was to create a Flask-based Weather Application using the OpenWeatherMap API with the five mandatory features (search by city, temperature, humidity, wind speed, weather condition), proper error handling, a responsive HTML/CSS interface, API key stored in an environment variable, and a beginner-friendly explanation of each file.
