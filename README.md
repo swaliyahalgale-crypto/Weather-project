@@ -1,5 +1,6 @@
-Weather Application
-Problem Statement
+
+**Weather Application**
+Problem Statement!
 Create a simple web-based Weather Application using Python. The application should allow users to search for the current weather of a city and display the required weather information.
 Assigned Feature Set
 Feature Set A
